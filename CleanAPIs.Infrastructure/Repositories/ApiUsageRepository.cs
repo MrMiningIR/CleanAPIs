@@ -1,0 +1,1 @@
+using CleanAPIs.Infrastructure.Data;using CleanAPIs.Application.Interfaces;using CleanAPIs.Domain.Entities;namespace CleanAPIs.Infrastructure.Repositories;public sealed class ApiUsageRepository(AppDbContext db):IApiUsageRepository{public async Task AddAsync(ApiUsageLog l,CancellationToken ct){db.ApiUsageLogs.Add(l);await db.SaveChangesAsync(ct);}}

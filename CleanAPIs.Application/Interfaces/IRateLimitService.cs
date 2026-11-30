@@ -1,0 +1,1 @@
+namespace CleanAPIs.Application.Interfaces; public interface IRateLimitService { Task<bool> IsAllowedAsync(string apiKeyId,string modelName,CancellationToken ct=default); Task RecordRequestAsync(string apiKeyId,string modelName,CancellationToken ct=default); }

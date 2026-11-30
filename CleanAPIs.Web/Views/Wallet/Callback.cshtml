@@ -1,0 +1,1 @@
+@model bool @{Layout="_Layout";ViewData["Title"]="Payment result";}<section class="card narrow"><h1>Payment @(Model?"confirmed":"not completed")</h1><p>@(Model?"Your wallet was credited.":"Payment could not be verified.")</p><a href="/Dashboard">Return to dashboard</a></section>

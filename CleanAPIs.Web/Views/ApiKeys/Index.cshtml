@@ -1,0 +1,2 @@
+@model IReadOnlyList<CleanAPIs.Domain.Entities.ApiKey>
+@{Layout="_Layout";}<h1>کلیدهای API</h1>@if(TempData["NewKey"] is string k){<p>این کلید را ذخیره کنید: <code>@k</code></p>}<form method="post" action="/ApiKeys/Create"><input name="name" required placeholder="نام کلید"><button>ساخت کلید</button></form><ul>@foreach(var k in Model){<li>@k.Name — @k.Prefix… — @k.Status</li>}</ul>

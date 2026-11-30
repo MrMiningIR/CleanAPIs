@@ -1,0 +1,3 @@
+using CleanAPIs.Domain.Enums; namespace CleanAPIs.Domain.Entities;
+public sealed class Wallet { public Guid Id{get;set;}=Guid.NewGuid(); public Guid UserId{get;set;} public decimal BalanceRial{get;set;} public DateTime LastUpdatedAt{get;set;}=DateTime.UtcNow; }
+public sealed class WalletTransaction { public Guid Id{get;set;}=Guid.NewGuid(); public Guid UserId{get;set;} public TransactionType Type{get;set;} public decimal AmountRial{get;set;} public decimal BalanceAfterRial{get;set;} public string IdempotencyKey{get;set;}=""; public Guid? ApiRequestId{get;set;} public Guid? ApiUsageLogId{get;set;} public bool IsSettled{get;set;} public DateTime? SettledAt{get;set;} public DateTime CreatedAt{get;set;}=DateTime.UtcNow; public string Description{get;set;}=""; }

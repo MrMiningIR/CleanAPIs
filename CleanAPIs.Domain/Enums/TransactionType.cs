@@ -1,0 +1,1 @@
+namespace CleanAPIs.Domain.Enums; public enum TransactionType { Deposit, Reservation, Usage, Release, Refund, AdminAdjustment, Reserve, SettleDelta }

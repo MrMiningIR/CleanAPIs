@@ -1,0 +1,1 @@
+EF Core migrations are represented by database/001_InitialSchema.sql. Run dotnet ef migrations add for future schema changes.
